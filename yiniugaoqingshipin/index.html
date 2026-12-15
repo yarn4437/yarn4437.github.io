@@ -1,0 +1,1073 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一牛高清视频播放_4K超清在线播放_免费高清视频平台</title>
+<meta name="description" content="一牛高清视频播放平台，提供4K超清、1080P蓝光在线播放体验，涵盖影视剧、纪录片、动漫综艺，支持多端流畅播放与智能推荐。">
+<meta name="keywords" content="一牛高清视频播放,4K超清在线播放,高清影视,免费高清视频平台">
+<meta name="author" content="一牛高清视频播放">
+<meta property="og:title" content="一牛高清视频播放_4K超清在线播放_免费高清视频平台">
+<meta property="og:description" content="一牛高清视频播放平台，4K超清、1080P蓝光在线播放，多端流畅体验。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.yiniu-hd.example/">
+<style>
+:root{
+  --brand:#1a6b8c;
+  --brand-dark:#0f4a63;
+  --brand-light:#2f93b8;
+  --accent:#f2a03d;
+  --accent-dark:#c97f22;
+  --ink:#12212b;
+  --ink-2:#394b57;
+  --ink-3:#6b7d89;
+  --bg:#f4f8fa;
+  --bg-2:#ffffff;
+  --line:#dfe8ed;
+  --ok:#2f8f5b;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(18,33,43,.09);
+  --shadow-lg:0 16px 44px rgba(18,33,43,.16);
+  --maxw:1180px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{color:var(--brand-light)}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+p{margin:0 0 1em}
+ul{margin:0;padding:0;list-style:none}
+button{font-family:inherit;font-size:inherit;cursor:pointer}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--accent);color:#1a1206}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;gap:1rem;
+  min-height:66px;
+}
+.logo{
+  display:flex;align-items:center;gap:.5rem;
+  font-weight:800;font-size:1.12rem;letter-spacing:.02em;
+  color:var(--brand-dark);white-space:nowrap;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-light));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:900;
+  box-shadow:0 4px 12px rgba(26,107,140,.35);
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--brand);color:#fff;border:none;
+  border-radius:10px;padding:.5rem .8rem;font-weight:600;
+}
+.main-nav{display:flex;gap:.15rem;margin-left:auto;flex-wrap:wrap}
+.main-nav a{
+  padding:.45rem .75rem;border-radius:9px;font-size:.94rem;
+  color:var(--ink-2);font-weight:600;transition:background .18s,color .18s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:rgba(26,107,140,.1);color:var(--brand-dark)}
+.header-cta{
+  background:var(--accent);color:#20160a;font-weight:700;
+  padding:.5rem 1rem;border-radius:999px;border:none;
+  transition:transform .18s,box-shadow .18s,background .18s;
+  box-shadow:0 4px 14px rgba(242,160,61,.4);
+  white-space:nowrap;
+}
+.header-cta:hover{background:var(--accent-dark);color:#fff;transform:translateY(-1px)}
+
+@media (max-width:860px){
+  .nav-toggle{display:inline-block}
+  .header-cta{display:none}
+  .main-nav{
+    position:absolute;top:66px;left:0;right:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;gap:0;padding:.5rem 1rem 1rem;
+    box-shadow:var(--shadow);
+    display:none;
+  }
+  .main-nav.open{display:flex}
+  .main-nav a{padding:.7rem .6rem;border-radius:8px}
+}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  color:#eaf5fa;
+  background:
+    linear-gradient(115deg,rgba(10,38,52,.94) 0%,rgba(15,74,99,.88) 48%,rgba(26,107,140,.72) 100%),
+    url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1600&q=60") center/cover no-repeat;
+  padding:4.2rem 0 3.6rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto 0 -1px 0;height:70px;
+  background:linear-gradient(to top,var(--bg),transparent);pointer-events:none;
+}
+.hero-grid{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;
+}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:rgba(242,160,61,.18);border:1px solid rgba(242,160,61,.55);
+  color:#ffd9a3;font-size:.82rem;font-weight:700;
+  padding:.3rem .85rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.85rem,4.4vw,2.9rem);
+  font-weight:900;letter-spacing:.01em;margin-bottom:.55em;
+  color:#fff;
+}
+.hero h1 em{font-style:normal;color:#ffc978}
+.hero-lead{font-size:1.06rem;color:#cfe4ee;max-width:52ch;margin-bottom:1.4rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.5rem;border-radius:999px;font-weight:700;
+  border:2px solid transparent;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--accent);color:#20160a;box-shadow:0 8px 22px rgba(242,160,61,.35)}
+.btn-primary:hover{background:#ffb54d;color:#20160a;transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(234,245,250,.5);color:#eaf5fa}
+.btn-ghost:hover{background:rgba(234,245,250,.14);transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem}
+.hero-stats dt{font-size:1.5rem;font-weight:900;color:#ffc978;line-height:1.2}
+.hero-stats dd{margin:0;font-size:.85rem;color:#a9c8d7}
+.hero-visual{
+  background:rgba(255,255,255,.08);
+  border:1px solid rgba(255,255,255,.22);
+  border-radius:20px;padding:1.1rem;
+  backdrop-filter:blur(6px);box-shadow:var(--shadow-lg);
+  transform:rotate(-1.2deg);
+}
+.hero-visual img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-visual figcaption{
+  font-size:.82rem;color:#bfdbe7;padding-top:.7rem;text-align:center;
+}
+@media (max-width:860px){
+  .hero{padding:2.6rem 0 2.4rem}
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-visual{transform:none}
+}
+
+/* ---------- Section base ---------- */
+.section{padding:3.6rem 0}
+.section-alt{background:var(--bg-2)}
+.section-head{max-width:62ch;margin-bottom:2rem}
+.section-eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.16em;
+  color:var(--brand-light);text-transform:uppercase;margin-bottom:.5rem;
+}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,1.95rem);font-weight:900}
+.section-head p{color:var(--ink-2);margin-bottom:0}
+
+/* ---------- Feature cards ---------- */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.card{
+  background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:#c2d9e4}
+.card h3{font-size:1.08rem;margin-bottom:.5rem}
+.card p{color:var(--ink-2);font-size:.95rem;margin-bottom:0}
+.icon-dot{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,rgba(26,107,140,.14),rgba(47,147,184,.18));
+  color:var(--brand-dark);font-size:1.15rem;font-weight:800;margin-bottom:.9rem;
+}
+@media (max-width:860px){.grid-3,.grid-4{grid-template-columns:1fr}}
+@media (min-width:861px) and (max-width:1100px){.grid-4{grid-template-columns:repeat(2,1fr)}.grid-3{grid-template-columns:repeat(2,1fr)}}
+
+/* ---------- Filter & list ---------- */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;
+  margin-bottom:1.4rem;
+}
+.search-box{position:relative;flex:1 1 260px;max-width:380px}
+.search-box input{
+  width:100%;padding:.7rem 1rem .7rem 2.5rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;font-size:.95rem;color:var(--ink);
+  transition:border-color .18s,box-shadow .18s;
+}
+.search-box input:focus{border-color:var(--brand-light);box-shadow:0 0 0 4px rgba(47,147,184,.18);outline:none}
+.search-box span{
+  position:absolute;left:.95rem;top:50%;transform:translateY(-50%);
+  color:var(--ink-3);font-size:1rem;pointer-events:none;
+}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.4rem .9rem;border-radius:999px;font-size:.88rem;font-weight:600;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.tag-btn:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-hint{font-size:.86rem;color:var(--ink-3);margin-bottom:1rem}
+
+.media-list{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.media-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s,box-shadow .2s;
+}
+.media-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.media-thumb{position:relative;aspect-ratio:16/9;overflow:hidden;background:#dbe7ee}
+.media-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .45s}
+.media-card:hover .media-thumb img{transform:scale(1.06)}
+.media-badge{
+  position:absolute;top:.6rem;left:.6rem;background:rgba(15,74,99,.88);
+  color:#fff;font-size:.74rem;font-weight:700;padding:.2rem .55rem;border-radius:6px;
+}
+.media-badge.hot{background:var(--accent);color:#20160a}
+.media-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.media-body h3{font-size:1.02rem;margin:0}
+.media-body h3 a{color:var(--ink)}
+.media-body h3 a:hover{color:var(--brand-dark)}
+.media-desc{font-size:.88rem;color:var(--ink-3);margin:0;flex:1}
+.media-meta{display:flex;gap:.5rem;flex-wrap:wrap;font-size:.78rem;color:var(--ink-3)}
+.media-meta .chip{background:var(--bg);border-radius:6px;padding:.12rem .5rem}
+.media-actions{display:flex;gap:.5rem;padding-top:.35rem;border-top:1px dashed var(--line);margin-top:.3rem}
+.act-btn{
+  display:inline-flex;align-items:center;gap:.3rem;
+  background:var(--bg);border:1px solid var(--line);border-radius:9px;
+  padding:.35rem .7rem;font-size:.82rem;font-weight:600;color:var(--ink-2);
+  transition:background .18s,color .18s,border-color .18s;
+}
+.act-btn:hover{background:#e7f1f6;border-color:#b8d3e0;color:var(--brand-dark)}
+.act-btn.liked{background:#ffe9e9;border-color:#ffb3b3;color:#c02828}
+.act-btn.faved{background:#fff4dd;border-color:#f6d08a;color:#a96c07}
+.empty-note{
+  grid-column:1/-1;text-align:center;padding:2.4rem 1rem;color:var(--ink-3);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+@media (max-width:860px){.media-list{grid-template-columns:1fr}}
+@media (min-width:861px) and (max-width:1100px){.media-list{grid-template-columns:repeat(2,1fr)}}
+
+/* ---------- Collection / showcase ---------- */
+.showcase{
+  display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;
+}
+.showcase img{border-radius:16px;box-shadow:var(--shadow-lg);aspect-ratio:4/3;object-fit:cover;width:100%}
+.showcase-text h2{font-size:clamp(1.35rem,2.4vw,1.85rem);font-weight:900}
+.showcase-text p{color:var(--ink-2)}
+.check-list{margin:1rem 0 0;display:grid;gap:.6rem}
+.check-list li{position:relative;padding-left:1.7rem;color:var(--ink-2);font-size:.96rem}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:0;
+  width:1.2rem;height:1.2rem;border-radius:50%;
+  background:rgba(47,143,91,.15);color:var(--ok);
+  font-size:.76rem;font-weight:900;display:grid;place-items:center;
+}
+@media (max-width:860px){.showcase{grid-template-columns:1fr}}
+
+/* ---------- FAQ ---------- */
+.faq-list{display:grid;gap:.7rem;max-width:840px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;
+  padding:1rem 1.15rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  transition:background .18s;
+}
+.faq-q:hover{background:var(--bg)}
+.faq-q .caret{transition:transform .25s;color:var(--brand-light);font-size:.9rem}
+.faq-item.open .faq-q .caret{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-2);font-size:.94rem}
+.faq-a p{padding:0 1.15rem 1.05rem;margin:0}
+
+/* ---------- CTA band ---------- */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand) 60%,var(--brand-light));
+  color:#eaf5fa;border-radius:20px;padding:2.6rem 2rem;text-align:center;
+  box-shadow:var(--shadow-lg);
+}
+.cta-band h2{color:#fff;font-size:clamp(1.35rem,2.5vw,1.9rem);font-weight:900}
+.cta-band p{color:#c6e1ed;max-width:60ch;margin-inline:auto}
+.cta-band .btn{margin-top:.8rem}
+
+/* ---------- Footer ---------- */
+.site-footer{background:#0d2b3a;color:#a9c8d7;padding:3rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#eaf5fa;font-size:.95rem;margin-bottom:.9rem;letter-spacing:.04em}
+.site-footer a{color:#a9c8d7;font-size:.9rem}
+.site-footer a:hover{color:#ffc978}
+.footer-links li{margin-bottom:.45rem}
+.footer-about p{font-size:.9rem;color:#8fb2c4}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;
+  font-size:.82rem;color:#7ea3b6;
+}
+@media (max-width:860px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.footer-grid{grid-template-columns:1fr}}
+
+/* ---------- Toast & back to top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#12212b;color:#eaf5fa;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;box-shadow:var(--shadow-lg);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:80;
+  width:46px;height:46px;border-radius:50%;border:none;
+  background:var(--brand);color:#fff;font-size:1.1rem;font-weight:800;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s,background .2s;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{background:var(--brand-dark);transform:translateY(-3px)}
+
+/* ---------- Modal ---------- */
+.modal{
+  position:fixed;inset:0;z-index:100;display:none;
+  background:rgba(10,28,38,.62);padding:1.2rem;
+  place-items:center;
+}
+.modal.open{display:grid}
+.modal-panel{
+  background:#fff;border-radius:18px;max-width:620px;width:100%;
+  padding:1.7rem;box-shadow:var(--shadow-lg);max-height:88vh;overflow:auto;
+}
+.modal-panel h3{margin-bottom:.4rem}
+.modal-panel p{color:var(--ink-2);font-size:.95rem}
+.modal-close{
+  float:right;background:var(--bg);border:1px solid var(--line);
+  width:34px;height:34px;border-radius:10px;color:var(--ink-2);font-weight:800;
+}
+.modal-close:hover{background:#e7f1f6}
+.field{display:block;margin-bottom:.9rem;font-size:.9rem;font-weight:600;color:var(--ink-2)}
+.field input,.field textarea{
+  width:100%;margin-top:.35rem;padding:.65rem .85rem;border-radius:10px;
+  border:1px solid var(--line);font-family:inherit;font-size:.94rem;color:var(--ink);
+}
+.field input:focus,.field textarea:focus{border-color:var(--brand-light);box-shadow:0 0 0 4px rgba(47,147,184,.16);outline:none}
+.submit-btn{
+  background:var(--brand);color:#fff;border:none;border-radius:10px;
+  padding:.7rem 1.4rem;font-weight:700;transition:background .18s;
+}
+.submit-btn:hover{background:var(--brand-dark)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="一牛高清视频播放 首页">
+      <span class="logo-mark" aria-hidden="true">牛</span>
+      <span>一牛高清视频播放</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#features">平台优势</a>
+      <a href="#library">高清片库</a>
+      <a href="#quality">画质体验</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系与投稿</a>
+    </nav>
+    <button class="header-cta" id="openAuth">立即观看</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-badge">4K / 1080P 双码率 · 全端同步</span>
+        <h1 id="heroTitle">一牛高清视频播放，让每一帧画面都清晰呈现</h1>
+        <p class="hero-lead">
+          一牛高清视频播放专注在线高清视频播放体验，从片源压缩、码率自适应到播放器解码逐层优化，
+          在手机、平板、电视与电脑之间无缝衔接。无论追剧、看纪录片还是重温经典电影，
+          都能获得稳定、细腻、不卡顿的观看感受。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">浏览高清片库</a>
+          <a class="btn btn-ghost" href="#quality">了解画质方案</a>
+        </div>
+        <dl class="hero-stats">
+          <div><dt>4K</dt><dd>超清片源持续上新</dd></div>
+          <div><dt>0.8s</dt><dd>平均起播等待时间</dd></div>
+          <div><dt>99.2%</dt><dd>播放稳定性监测值</dd></div>
+        </dl>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=900&q=60" alt="一牛高清视频播放在家庭客厅大屏上呈现的超清电影画面" loading="lazy">
+        <figcaption>一牛高清视频播放 · 客厅大屏 4K 观影示意</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="features" aria-labelledby="featTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-eyebrow">平台优势</span>
+        <h2 id="featTitle">一牛高清视频播放为什么更流畅</h2>
+        <p>
+          高清视频播放的体验由片源质量、传输链路与解码能力共同决定。一牛高清视频播放在这三个环节持续投入，
+          让用户在不同网络环境下都能获得与屏幕相匹配的清晰度。
+        </p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon-dot" aria-hidden="true">源</div>
+          <h3>片源级高清整理</h3>
+          <p>片源入库前统一进行分辨率、帧率与色彩空间校验，剔除模糊版本与错版字幕，确保一牛高清视频播放呈现的画面干净、层次分明。</p>
+        </article>
+        <article class="card">
+          <div class="icon-dot" aria-hidden="true">链</div>
+          <h3>自适应码率传输</h3>
+          <p>播放器实时感知带宽波动，在 4K、1080P 与 720P 之间平滑切换，避免因瞬时网络抖动导致画面停顿或马赛克。</p>
+        </article>
+        <article class="card">
+          <div class="icon-dot" aria-hidden="true">解</div>
+          <h3>硬件解码优先</h3>
+          <p>优先调用设备硬件解码能力，降低 CPU 占用与机身发热，长时间观看高清视频依然保持画面稳定与设备流畅。</p>
+        </article>
+        <article class="card">
+          <div class="icon-dot" aria-hidden="true">跨</div>
+          <h3>多端进度云同步</h3>
+          <p>手机看到一半的剧集，回到电脑可以接着播放。观看记录、收藏与播放进度在一牛高清视频播放的账号下自动同步。</p>
+        </article>
+        <article class="card">
+          <div class="icon-dot" aria-hidden="true">荐</div>
+          <h3>兴趣化内容推荐</h3>
+          <p>结合观看时长、类型偏好与收藏行为，生成更贴近个人口味的推荐列表，减少在海量片库中反复翻找的时间。</p>
+        </article>
+        <article class="card">
+          <div class="icon-dot" aria-hidden="true">护</div>
+          <h3>观看时长提醒</h3>
+          <p>提供定时休息提示与夜间护眼模式，在欣赏高清内容的同时兼顾用眼健康，适合学生与长时间办公人群。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="library" aria-labelledby="libTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-eyebrow">高清片库</span>
+        <h2 id="libTitle">一牛高清视频播放精选片单</h2>
+        <p>
+          支持按类型筛选与关键词搜索，快速定位想看的作品。以下片单为一牛高清视频播放近期重点推荐内容，
+          覆盖电影、剧集、纪录片、动漫与综艺等多种类型。
+        </p>
+      </div>
+
+      <div class="toolbar" role="search">
+        <div class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索片名或类型</label>
+          <input id="searchInput" type="search" placeholder="搜索片名、类型或标签……" autocomplete="off">
+        </div>
+        <div class="tags" id="tagBar" role="group" aria-label="类型筛选">
+          <button class="tag-btn active" data-tag="全部">全部</button>
+          <button class="tag-btn" data-tag="电影">电影</button>
+          <button class="tag-btn" data-tag="剧集">剧集</button>
+          <button class="tag-btn" data-tag="纪录片">纪录片</button>
+          <button class="tag-btn" data-tag="动漫">动漫</button>
+          <button class="tag-btn" data-tag="综艺">综艺</button>
+        </div>
+      </div>
+      <p class="result-hint" id="resultHint">当前显示全部 8 部精选内容</p>
+
+      <div class="media-list" id="mediaList">
+
+        <article class="media-card" data-tag="电影" data-keywords="迷雾海岸 悬疑 电影 4k">
+          <div class="media-thumb">
+            <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=700&q=60" alt="一牛高清视频播放电影《迷雾海岸》4K超清画面" loading="lazy">
+            <span class="media-badge hot">4K 首发</span>
+          </div>
+          <div class="media-body">
+            <h3>《迷雾海岸》</h3>
+            <p class="media-desc">悬疑犯罪片，海雾弥漫的小镇里真相层层剥开。一牛高清视频播放提供 4K HDR 版本，暗部细节保留完整。</p>
+            <div class="media-meta">
+              <span class="chip">电影</span><span class="chip">4K</span><span class="chip">128 分钟</span>
+            </div>
+            <div class="media-actions">
+              <button class="act-btn" data-act="like">👍 <span class="num">1286</span></button>
+              <button class="act-btn" data-act="fave">☆ 收藏</button>
+              <button class="act-btn" data-act="copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-card" data-tag="剧集" data-keywords="长夜将明 都市 剧集 1080p">
+          <div class="media-thumb">
+            <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=700&q=60" alt="一牛高清视频播放都市剧集《长夜将明》1080P画面" loading="lazy">
+            <span class="media-badge">热播中</span>
+          </div>
+          <div class="media-body">
+            <h3>《长夜将明》</h3>
+            <p class="media-desc">都市职场群像剧，讲述普通演员与制作团队在行业沉浮中的坚持。全 36 集，支持倍速与片头跳过。</p>
+            <div class="media-meta">
+              <span class="chip">剧集</span><span class="chip">1080P</span><span class="chip">36 集</span>
+            </div>
+            <div class="media-actions">
+              <button class="act-btn" data-act="like">👍 <span class="num">942</span></button>
+              <button class="act-btn" data-act="fave">☆ 收藏</button>
+              <button class="act-btn" data-act="copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-card" data-tag="纪录片" data-keywords="极地之声 纪录片 自然 4k">
+          <div class="media-thumb">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=60" alt="一牛高清视频播放自然纪录片《极地之声》极光高清画面" loading="lazy">
+            <span class="media-badge">4K 典藏</span>
+          </div>
+          <div class="media-body">
+            <h3>《极地之声》</h3>
+            <p>自然纪录片，记录极地冰原的声音与光影。一牛高清视频播放在线播放支持立体声与全景声双轨切换。</p>
+            <div class="media-meta">
+              <span class="chip">纪录片</span><span class="chip">4K</span><span class="chip">6 集</span>
+            </div>
+            <div class="media-actions">
+              <button class="act-btn" data-act="like">👍 <span class="num">1567</span></button>
+              <button class="act-btn" data-act="fave">☆ 收藏</button>
+              <button class="act-btn" data-act="copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-card" data-tag="动漫" data-keywords="云海旅人 动漫 奇幻 1080p">
+          <div class="media-thumb">
+            <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=700&q=60" alt="一牛高清视频播放奇幻动漫《云海旅人》高清剧照" loading="lazy">
+            <span class="media-badge hot">新番</span>
+          </div>
+          <div class="media-body">
+            <h3>《云海旅人》</h3>
+            <p class="media-desc">奇幻冒险动画，少年与飞行机械的旅程。线条清晰、色彩通透，适合在平板的大屏上细看画面细节。</p>
+            <div class="media-meta">
+              <span class="chip">动漫</span><span class="chip">1080P</span><span class="chip">12 集</span>
+            </div>
+            <div class="media-actions">
+              <button class="act-btn" data-act="like">👍 <span class="num">803</span></button>
+              <button class="act-btn" data-act="fave">☆ 收藏</button>
+              <button class="act-btn" data-act="copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-card" data-tag="综艺" data-keywords="声浪现场 综艺 音乐 1080p">
+          <div class="media-thumb">
+            <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=700&q=60" alt="一牛高清视频播放音乐综艺《声浪现场》舞台画面" loading="lazy">
+            <span class="media-badge">每周更新</span>
+          </div>
+          <div class="media-body">
+            <h3>《声浪现场》</h3>
+            <p>音乐竞演综艺，收录现场多机位画面与幕后花絮。一牛高清视频播放的弹幕功能可与观众同步讨论舞台表现。</p>
+            <div class="media-meta">
+              <span class="chip">综艺</span><span class="chip">1080P</span><span class="chip">24 期</span>
+            </div>
+            <div class="media-actions">
+              <button class="act-btn" data-act="like">👍 <span class="num">654</span></button>
+              <button class="act-btn" data-act="fave">☆ 收藏</button>
+              <button class="act-btn" data-act="copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-card" data-tag="电影" data-keywords="铁轨尽头 公路 电影 1080p">
+          <div class="media-thumb">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=700&q=60" alt="一牛高清视频播放公路电影《铁轨尽头》高清画面" loading="lazy">
+            <span class="media-badge">经典重映</span>
+          </div>
+          <div class="media-body">
+            <h3>《铁轨尽头》</h3>
+            <p class="media-desc">公路题材电影，以长镜头与自然光著称。经过重新压制后，在一牛高清视频播放上可获得更干净的颗粒质感。</p>
+            <div class="media-meta">
+              <span class="chip">电影</span><span class="chip">1080P</span><span class="chip">112 分钟</span>
+            </div>
+            <div class="media-actions">
+              <button class="act-btn" data-act="like">👍 <span class="num">729</span></button>
+              <button class="act-btn" data-act="fave">☆ 收藏</button>
+              <button class="act-btn" data-act="copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-card" data-tag="纪录片" data-keywords="手艺之光 纪录片 人文 4k">
+          <div class="media-thumb">
+            <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=700&q=60" alt="一牛高清视频播放人文纪录片《手艺之光》手作细节画面" loading="lazy">
+            <span class="media-badge">4K 人文</span>
+          </div>
+          <div class="media-body">
+            <h3>《手艺之光》</h3>
+            <p class="media-desc">记录传统手工艺人与工具的日常。微距画面清晰锐利，能看清木纹与金属的细微质感，适合大屏观看。</p>
+            <div class="media-meta">
+              <span class="chip">纪录片</span><span class="chip">4K</span><span class="chip">8 集</span>
+            </div>
+            <div class="media-actions">
+              <button class="act-btn" data-act="like">👍 <span class="num">588</span></button>
+              <button class="act-btn" data-act="fave">☆ 收藏</button>
+              <button class="act-btn" data-act="copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-card" data-tag="剧集" data-keywords="南岸旧事 年代 剧集 4k">
+          <div class="media-thumb">
+            <img src="https://images.unsplash.com/photo-1526772662000-3f88f10405ff?auto=format&fit=crop&w=700&q=60" alt="一牛高清视频播放年代剧《南岸旧事》街景画面" loading="lazy">
+            <span class="media-badge hot">口碑榜</span>
+          </div>
+          <div class="media-body">
+            <h3>《南岸旧事》</h3>
+            <p class="media-desc">年代剧，讲述老码头一带两代人的故事。暖色调画面与胶片质感结合，在一牛高清视频播放上层次更丰富。</p>
+            <div class="media-meta">
+              <span class="chip">剧集</span><span class="chip">4K</span><span class="chip">40 集</span>
+            </div>
+            <div class="media-actions">
+              <button class="act-btn" data-act="like">👍 <span class="num">1102</span></button>
+              <button class="act-btn" data-act="fave">☆ 收藏</button>
+              <button class="act-btn" data-act="copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="quality" aria-labelledby="qTitle">
+    <div class="wrap">
+      <div class="showcase">
+        <div class="showcase-text">
+          <span class="section-eyebrow">画质体验</span>
+          <h2 id="qTitle">从 720P 到 4K，一牛高清视频播放的清晰度分级</h2>
+          <p>
+            不同设备与带宽条件需要匹配不同码率。一牛高清视频播放提供四档清晰度，并在播放过程中自动选择最优解，
+            用户也可以手动锁定，以便在流量紧张或外出场景下控制数据消耗。
+          </p>
+          <ul class="check-list">
+            <li><strong>4K 超清</strong>：适合 55 英寸以上电视与稳定宽带的家庭场景，保留暗部与高光细节。</li>
+            <li><strong>1080P 高清</strong>：电脑与平板观看的默认档位，兼顾清晰度与加载速度。</li>
+            <li><strong>720P 标清</strong>：移动网络下的省流选择，画面依然可用且切换无感。</li>
+            <li><strong>智能降级</strong>：网络抖动时自动降低码率并在恢复后回切，减少手动干预。</li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=900&q=60" alt="客厅电视展示一牛高清视频播放4K超清画质效果" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" aria-labelledby="sceneTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-eyebrow">使用场景</span>
+        <h2 id="sceneTitle">一牛高清视频播放在不同设备上的打开方式</h2>
+        <p>日常状态切换频繁，高清视频播放体验应当随设备与场景自然变化。以下为常见使用方式与适配建议。</p>
+      </div>
+      <div class="grid-4">
+        <article class="card">
+          <div class="icon-dot" aria-hidden="true">📱</div>
+          <h3>手机通勤</h3>
+          <p>竖屏浏览片单，横屏自动进入播放。支持离线缓存与后台音频播放，地铁隧道内也不易中断。</p>
+        </article>
+        <article class="card">
+          <div class="icon-dot" aria-hidden="true">💻</div>
+          <h3>桌面办公</h3>
+          <p>小窗模式贴边播放，不影响处理文档；快捷键控制进度与音量，长时间观看也更省心。</p>
+        </article>
+        <article class="card">
+          <div class="icon-dot" aria-hidden="true">📺</div>
+          <h3>客厅大屏</h3>
+          <p>电视端界面以大图与远距操作为核心设计，遥控器方向键即可完成选片、切换清晰度等操作。</p>
+        </article>
+        <article class="card">
+          <div class="icon-dot" aria-hidden="true">🛋️</div>
+          <h3>夜间观影</h3>
+          <p>护眼色调与亮度自适应，减少深夜大屏刺眼感，同时保持画面细节不糊成一片。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-eyebrow">平台动态</span>
+        <h2 id="newsTitle">一牛高清视频播放近期更新与内容观察</h2>
+        <p>片源更新节奏、播放器能力迭代与用户反馈处理，是一牛高清视频播放日常运营中持续关注的三件事。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>播放器内核升级，起播等待进一步缩短</h3>
+          <p>新版播放器优化了首个关键帧的解析顺序，在同等网络条件下，一牛高清视频播放的平均起播等待时间由 1.1 秒左右下降至 0.8 秒附近，切片拖动后的画面恢复也更为连贯。</p>
+        </article>
+        <article class="card">
+          <h3>纪录片专区扩充，4K 片源占比提升</h3>
+          <p>自然、人文与工艺类纪录片持续入库，其中 4K 片源占比明显提升。对画质敏感的用户可在片单中直接按清晰度筛选，减少逐部点开确认的步骤。</p>
+        </article>
+        <article class="card">
+          <h3>家长模式与观看时长提醒上线</h3>
+          <p>可设置单日观看上限与内容分级范围，达到阈值后提示休息。该功能对家庭共用设备较为实用，也能帮助青少年养成更规律的观看习惯。</p>
+        </article>
+        <article class="card">
+          <h3>弹幕密度调节与关键词屏蔽</h3>
+          <p>综艺与剧集支持自定义弹幕密度，并可按关键词过滤。既保留多人同看的讨论氛围，也避免密集弹幕遮挡画面细节。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于一牛高清视频播放的疑问解答</h2>
+        <p>以下整理来自用户反馈频率较高的问题，便于快速了解播放、清晰度与账号相关的处理方式。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一牛高清视频播放出现卡顿时应该如何处理？<span class="caret" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>建议先检查当前清晰度档位与网络带宽是否匹配。若在移动网络下，可手动切换至 720P；若在家庭宽带下仍卡顿，可尝试关闭同时占用带宽的其他设备，并确认播放器已开启硬件解码。仍未改善时，刷新页面重新建立连接通常可以恢复。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么同一部影片在不同设备上清晰度不同？<span class="caret" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>清晰度会根据设备支持的解码规格与当前带宽自动选择。小尺寸屏幕的手机在 720P 下已有较好观感，而大屏电视更依赖 4K 片源。用户可以在播放界面手动锁定清晰度，锁定后不会因瞬时波动自动调整。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">观看记录与收藏会同步到其他设备吗？<span class="caret" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>登录同一账号后，观看历史、播放进度与收藏列表会在一牛高清视频播放的多端之间自动同步。若发现不同步，可先确认账号是否一致，再手动触发一次同步刷新。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">播放时字幕与音轨如何选择？<span class="caret" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>播放器支持多语言音轨与多版本字幕切换，可在播放界面的设置中调整字幕大小、位置与描边强度。若发现字幕与画面不同步，可尝试切换其他字幕版本或重新加载影片。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何提交影片需求或内容建议？<span class="caret" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>可通过页面底部的投稿入口提交想看的影片名称、类型或具体问题描述。运营团队会定期汇总用户需求，并将反馈较多的内容纳入后续片源整理与更新计划。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact" aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2 id="ctaTitle">开始你的一牛高清视频播放之旅</h2>
+        <p>打开页面即可浏览精选片单，体验 4K 与 1080P 之间的自由切换。若你希望推荐影片或反馈播放问题，欢迎通过投稿入口与我们联系。</p>
+        <button class="btn btn-primary" id="openJoin">提交投稿与反馈</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <div class="logo" style="color:#eaf5fa;margin-bottom:.8rem">
+          <span class="logo-mark" aria-hidden="true">牛</span>
+          <span>一牛高清视频播放</span>
+        </div>
+        <p>一牛高清视频播放致力于提供稳定、清晰、易用的在线高清视频播放体验，让好内容在不同屏幕上都能被完整看见。</p>
+      </div>
+      <div>
+        <h3>平台栏目</h3>
+        <ul class="footer-links">
+          <li><a href="#features">平台优势</a></li>
+          <li><a href="#library">高清片库</a></li>
+          <li><a href="#quality">画质体验</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门类型</h3>
+        <ul class="footer-links">
+          <li><a href="#library">4K 超清电影</a></li>
+          <li><a href="#library">1080P 热播剧集</a></li>
+          <li><a href="#library">自然人文纪录片</a></li>
+          <li><a href="#library">动画与综艺</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务与支持</h3>
+        <ul class="footer-links">
+          <li><a href="#contact">投稿与反馈</a></li>
+          <li><a href="#faq">播放问题排查</a></li>
+          <li><a href="#quality">清晰度说明</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 一牛高清视频播放 · 保留所有权利</span>
+      <span>页面内容用于展示平台服务与片库信息</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="back-top" id="backTop" aria-label="回到页面顶部">↑</button>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-panel">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">投稿与反馈</h3>
+    <p id="modalDesc">填写你希望看到的影片或遇到的播放问题，我们会定期整理并纳入内容更新计划。</p>
+    <form id="joinForm">
+      <label class="field">称呼
+        <input type="text" name="name" placeholder="如何称呼你" required>
+      </label>
+      <label class="field">联系方式
+        <input type="email" name="email" placeholder="用于回复的邮箱" required>
+      </label>
+      <label class="field">内容描述
+        <textarea name="msg" rows="4" placeholder="例如：希望增加某部 4K 纪录片 / 播放某剧集时出现卡顿" required></textarea>
+      </label>
+      <button type="submit" class="submit-btn">提交反馈</button>
+    </form>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"一牛高清视频播放",
+  "url":"https://www.yiniu-hd.example/",
+  "description":"一牛高清视频播放平台，提供4K超清、1080P蓝光在线播放体验，涵盖影视剧、纪录片、动漫综艺，支持多端流畅播放与智能推荐。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.yiniu-hd.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"一牛高清视频播放",
+  "url":"https://www.yiniu-hd.example/",
+  "logo":"https://www.yiniu-hd.example/logo.png",
+  "description":"一牛高清视频播放关注高清视频在线播放的画质、稳定性与多端体验。"
+}
+</script>
+
+<script>
+(function(){
+  /* ---------- Toast ---------- */
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},1900);
+  }
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=860){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰ 菜单';
+    }
+  });
+
+  /* ---------- 片库搜索 + 标签筛选 ---------- */
+  var searchInput=document.getElementById('searchInput');
+  var tagBar=document.getElementById('tagBar');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#mediaList .media-card'));
+  var resultHint=document.getElementById('resultHint');
+  var mediaList=document.getElementById('mediaList');
+  var activeTag='全部';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var tag=card.getAttribute('data-tag');
+      var kw=(card.getAttribute('data-keywords')||'')+' '+(card.textContent||'');
+      var matchTag=(activeTag==='全部'||tag===activeTag);
+      var matchQ=(q===''||kw.toLowerCase().indexOf(q)>-1);
+      var ok=matchTag&&matchQ;
+      card.style.display=ok?'':'none';
+      if(ok) shown++;
+    });
+    var old=document.querySelector('.empty-note');
+    if(old) old.parentNode.removeChild(old);
+    if(shown===0){
+      var note=document.createElement('p');
+      note.className='empty-note';
+      note.textContent='没有找到匹配的内容，换个关键词或切换类型试试。';
+      mediaList.appendChild(note);
+    }
+    resultHint.textContent='当前显示 '+(activeTag==='全部'?'全部':activeTag)+' 类型共 '+shown+' 部内容';
+  }
+
+  tagBar.addEventListener('click',function(e){
+    var btn=e.target.closest('.tag-btn');
+    if(!btn) return;
+    Array.prototype.forEach.call(tagBar.querySelectorAll('.tag-btn'),function(b){
+      b.classList.remove('active');
+    });
+    btn.classList.add('active');
+    activeTag=btn.getAttribute('data-tag');
+    applyFilter();
+  });
+
+  var searchTimer=null;
+  searchInput.addEventListener('input',function(){
+    clearTimeout(searchTimer);
+    searchTimer=setTimeout(applyFilter,180);
+  });
+
+  /* ---------- 点赞 / 收藏 / 复制 ---------- */
+  mediaList.addEventListener('click',function(e){
+    var btn=e.target.closest('.act-btn');
+    if(!btn) return;
+    var act=btn.getAttribute('data-act');
+    var card=btn.closest('.media-card');
+    var title=card.querySelector('h3').textContent.trim();
+
+    if(act==='like'){
+      var numEl=btn.querySelector('.num');
+      var n=parseInt(numEl.textContent,10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        numEl.textContent=n-1;
+        toast('已取消点赞');
+      }else{
+        btn.classList.add('liked');
+        numEl.textContent=n+1;
+        toast('已点赞 · 感谢支持');
+      }
+    }
+
+    if(act==='fave'){
+      if(btn.classList.contains('faved')){
+        btn.classList.remove('faved');
+        btn.textContent='☆ 收藏';
+        toast('已取消收藏');
+      }else{
+        btn.classList.add('faved');
+        btn.textContent='★ 已收藏';
+        toast('已收藏：'+title);
+      }
+    }
+
+    if(act==='copy'){
+      var url=location.origin+location.pathname+'#library';
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          toast('链接已复制到剪贴板');
+        },function(){
+          toast('复制失败，请手动复制地址栏链接');
+        });
+      }else{
+        var tmp=document.createElement('input');
+        tmp.value=url;
+        document.body.appendChild(tmp);
+        tmp.select();
+        try{document.execCommand('copy');toast('链接已复制到剪贴板');}
+        catch(err){toast('复制失败，请手动复制地址栏链接');}
+        document.body.removeChild(tmp);
+      }
+    }
+  });
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  document.getElementById('faqList').addEventListener('click',function(e){
+    var q=e.target.closest('.faq-q');
+    if(!q) return;
+    var item=q.parentElement;
+    var panel=item.querySelector('.faq-a');
+    var isOpen=item.classList.contains('open');
+    if(isOpen){
+      item.classList.remove('open');
+      q.setAttribute('aria-expanded','false');
+      panel.style.maxHeight='0px';
+    }else{
+      item.classList.add('open');
+      q.setAttribute('aria-expanded','true');
+      panel.style.maxHeight=panel.scrollHeight+'px';
+    }
+  });
+
+  /* ---------- 弹窗：投稿 / 观看提示 ---------- */
+  var modal=document.getElementById('modal');
+  var modalTitle=document.getElementById('modalTitle');
+  var modalDesc=document.getElementById('modalDesc');
+  var modalClose=document.getElementById('modalClose');
+
+  function openModal(title,desc){
+    modalTitle.textContent=title;
+    modalDesc.textContent=desc;
+    modal.classList.add('open');
+    document.body.style.overflow='hidden';
+  }
+  function closeModal(){
+    modal.classList.remove('open');
+    document.body.style.overflow='';
+  }
+  document.getElementById('openJoin').addEventListener('click',function(){
+    openModal('投稿与反馈','填写你希望看到的影片或遇到的播放问题，我们会定期整理并纳入内容更新计划。');
+  });
+  document.getElementById('openAuth').addEventListener('click',function(){
+    openModal('立即观看','在片库中选择任意影片即可开始高清播放。登录账号后，观看记录与收藏会在多端同步。');
+  });
+  modalClose.addEventListener('click',closeModal);
+  modal.addEventListener('click',function(e){
+    if(e.target===modal) closeModal();
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'&&modal.classList.contains('open')) closeModal();
+  });
+
+  document.getElementById('joinForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    this.reset();
+    closeModal();
+    toast('反馈已提交，感谢你的建议');
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){
+      backTop.classList.add('show');
+    }else{
+      backTop.classList.remove('show');
+    }
+  },{passive:true});
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+  </html>
